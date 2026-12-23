@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of flabrew/flabrew.** Not for installation: use [Packagist](https://packagist.org/packages/flabrew/flabrew) or the [upstream repository](https://github.com/flarum-lang/hebrew).
 
-**0** versions archived · Latest: [`3.0.16`](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v3.0.16) · License: `MIT` · Flarum: `^2.0`
+**36** versions archived · Latest: [`3.0.16`](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v3.0.16) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.1` | 2021-10-26 | `^1.1` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v1.1) |
+| `1.2.0` | 2022-08-29 | `^1.1` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v1.2.0) |
+| `2.0.0` | 2022-08-29 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.0.0) |
+| `2.0.1` | 2022-08-29 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.0.1) |
+| `2.1.0` | 2022-09-02 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.1.0) |
+| `2.2.0` | 2022-09-02 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.2.0) |
+| `2.3.0` | 2022-09-02 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.3.0) |
+| `2.3.1` | 2022-09-02 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.3.1) |
+| `2.4.0` | 2022-09-03 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.4.0) |
+| `2.5.0` | 2022-09-03 | `^1.3` | [Browse](https://github.com/flarchive/flarum-lang-hebrew/tree/archive/v2.5.0) |
+
+[View all 36 versions](https://github.com/flarchive/flarum-lang-hebrew/tags)
 
 Catalog entry: [packages/flarum-lang-hebrew.json](https://github.com/flarchive/archive-index/blob/main/packages/flarum-lang-hebrew.json)
 
